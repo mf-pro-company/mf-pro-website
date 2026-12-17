@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>mf-pro – IT-Consulting für Mainframe, Db2 und Migration</title>
 <meta name="description" content="mf-pro: freiberufliches IT-Consulting. Mainframe/z/OS, Db2, Control-M-Migration und Python-Automatisierung – projektbezogen und eigenverantwortlich.">
+<meta name="theme-color" content="#f7f8f3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%231b2a3f'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='15' font-weight='700' text-anchor='middle' fill='%23ddebd5'%3Emf%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -24,27 +26,31 @@
   <div class="wrap">
 
     <div class="hero">
-      <h1>IT-Consulting für Mainframe, Datenbanken und Migration</h1>
-      <p class="lead">Ich unterstütze Unternehmen projektbezogen bei Betrieb, Modernisierung und Automatisierung ihrer Mainframe-Umgebungen – als freiberuflicher IT-Consultant, eigenverantwortlich und mit eigenen Arbeitsmitteln.</p>
-      <a class="btn" href="#kontakt">Projekt anfragen</a>
+      <div class="hero-sheet">
+        <h1>IT-Consulting für Mainframe, Datenbanken und Migration</h1>
+        <p class="lead">Ich unterstütze Unternehmen projektbezogen bei Betrieb, Modernisierung und Automatisierung ihrer Mainframe-Umgebungen – als freiberuflicher IT-Consultant, eigenverantwortlich und mit eigenen Arbeitsmitteln.</p>
+        <a class="btn" href="#kontakt">Projekt anfragen</a>
+        <p class="jcl" aria-hidden="true">//MFPRO   JOB (BERATUNG),'ECKHARDT',CLASS=A
+//SCHRITT1 EXEC PGM=ZOS,PARM='Db2,CONTROLM,PYTHON'</p>
+      </div>
     </div>
 
     <section id="leistungen">
       <h2>Leistungen</h2>
-      <div class="grid">
-        <div class="card">
+      <div class="listing">
+        <div class="row">
           <h3>Mainframe / z/OS</h3>
           <p>Analyse, Entwicklung und Betriebsunterstützung in z/OS-Umgebungen, einschließlich JCL und Batch-Verarbeitung.</p>
         </div>
-        <div class="card">
+        <div class="row">
           <h3>Db2</h3>
           <p>Unterstützung bei Datenbankbetrieb, Utilities, Performance und Datenmigration auf Db2 for z/OS.</p>
         </div>
-        <div class="card">
+        <div class="row">
           <h3>Control-M-Migration</h3>
           <p>Planung und Durchführung von Job-Scheduling-Migrationen auf Control-M, inklusive Konvertierung und Test.</p>
         </div>
-        <div class="card">
+        <div class="row">
           <h3>Python-Automatisierung</h3>
           <p>Skripte und Werkzeuge, die wiederkehrende Aufgaben in Migration und Betrieb zuverlässig automatisieren.</p>
         </div>
@@ -64,11 +70,9 @@
 
     <section id="kontakt">
       <h2>Kontakt</h2>
-      <p>Sie planen ein Projekt oder haben eine Frage? Schreiben Sie mir kurz, worum es geht – ich melde mich zeitnah.</p>
-      <p>
-        <strong>mf-pro – Oliver Eckhardt</strong><br>
-        E-Mail: <a href="mailto:kontakt@mf-pro.de">kontakt@mf-pro.de</a>
-      </p>
+      <p class="intro">Sie planen ein Projekt oder haben eine Frage? Schreiben Sie mir kurz, worum es geht – ich melde mich zeitnah.</p>
+      <a class="contact-mail" href="mailto:kontakt@mf-pro.de">kontakt@mf-pro.de</a>
+      <p class="contact-name">mf-pro – Oliver Eckhardt</p>
     </section>
 
   </div>
