@@ -23,59 +23,78 @@
 </header>
 
 <main id="top">
-  <div class="wrap">
 
-    <div class="hero">
-      <div class="hero-sheet">
+  <div class="hero">
+    <div class="wrap">
+      <div>
         <h1>IT-Consulting für Mainframe, Datenbanken und Migration</h1>
         <p class="lead">Ich unterstütze Unternehmen projektbezogen bei Betrieb, Modernisierung und Automatisierung ihrer Mainframe-Umgebungen – als freiberuflicher IT-Consultant, eigenverantwortlich und mit eigenen Arbeitsmitteln.</p>
         <a class="btn" href="#kontakt">Projekt anfragen</a>
-        <p class="jcl" aria-hidden="true">//MFPRO   JOB (BERATUNG),'ECKHARDT',CLASS=A
-//SCHRITT1 EXEC PGM=ZOS,PARM='Db2,CONTROLM,PYTHON'</p>
       </div>
+      <pre class="jcl" aria-hidden="true"><b>//MFPRO</b>    JOB (BERATUNG),'ECKHARDT'
+<b>//ZOS</b>      EXEC PGM=MAINFRAME
+<b>//DB2</b>      EXEC PGM=DATENBANK
+<b>//CONTROLM</b> EXEC PGM=MIGRATION
+<b>//PYTHON</b>   EXEC PGM=AUTOMATION
+<b>//SYSOUT</b>   DD SYSOUT=*</pre>
     </div>
+  </div>
+  <div class="greenbar" aria-hidden="true"></div>
+
+  <div class="wrap">
 
     <section id="leistungen">
-      <h2>Leistungen</h2>
-      <div class="listing">
-        <div class="row">
-          <h3>Mainframe / z/OS</h3>
-          <p>Analyse, Entwicklung und Betriebsunterstützung in z/OS-Umgebungen, einschließlich JCL und Batch-Verarbeitung.</p>
-        </div>
-        <div class="row">
-          <h3>Db2</h3>
-          <p>Unterstützung bei Datenbankbetrieb, Utilities, Performance und Datenmigration auf Db2 for z/OS.</p>
-        </div>
-        <div class="row">
-          <h3>Control-M-Migration</h3>
-          <p>Planung und Durchführung von Job-Scheduling-Migrationen auf Control-M, inklusive Konvertierung und Test.</p>
-        </div>
-        <div class="row">
-          <h3>Python-Automatisierung</h3>
-          <p>Skripte und Werkzeuge, die wiederkehrende Aufgaben in Migration und Betrieb zuverlässig automatisieren.</p>
+      <div class="cols">
+        <h2>Leistungen</h2>
+        <div class="services">
+          <div class="service">
+            <h3>Mainframe / z/OS</h3>
+            <p>Analyse, Entwicklung und Betriebsunterstützung in z/OS-Umgebungen, einschließlich JCL und Batch-Verarbeitung.</p>
+          </div>
+          <div class="service">
+            <h3>Db2</h3>
+            <p>Unterstützung bei Datenbankbetrieb, Utilities, Performance und Datenmigration auf Db2 for z/OS.</p>
+          </div>
+          <div class="service">
+            <h3>Control-M-Migration</h3>
+            <p>Planung und Durchführung von Job-Scheduling-Migrationen auf Control-M, inklusive Konvertierung und Test.</p>
+          </div>
+          <div class="service">
+            <h3>Python-Automatisierung</h3>
+            <p>Skripte und Werkzeuge, die wiederkehrende Aufgaben in Migration und Betrieb zuverlässig automatisieren.</p>
+          </div>
         </div>
       </div>
     </section>
 
     <section id="arbeitsweise">
-      <h2>Arbeitsweise</h2>
-      <ul class="plain">
-        <li>Projektbezogene Zusammenarbeit auf Basis klar umrissener Aufträge und Leistungen.</li>
-        <li>Eigenverantwortliche Planung und Ausführung: Ich bestimme Vorgehen, Zeiteinteilung und Arbeitsort selbst.</li>
-        <li>Eigene Arbeitsmittel und eigene Werkzeuge.</li>
-        <li>Abrechnung über Rechnung für erbrachte Leistungen.</li>
-        <li>Offen für weitere Auftraggeber und neue Projekte.</li>
-      </ul>
-    </section>
-
-    <section id="kontakt">
-      <h2>Kontakt</h2>
-      <p class="intro">Sie planen ein Projekt oder haben eine Frage? Schreiben Sie mir kurz, worum es geht – ich melde mich zeitnah.</p>
-      <a class="contact-mail" href="mailto:kontakt@mf-pro.de">kontakt@mf-pro.de</a>
-      <p class="contact-name">mf-pro – Oliver Eckhardt</p>
+      <div class="cols">
+        <h2>Arbeitsweise</h2>
+        <ul class="plain">
+          <li>Projektbezogene Zusammenarbeit auf Basis klar umrissener Aufträge und Leistungen.</li>
+          <li>Eigenverantwortliche Planung und Ausführung: Ich bestimme Vorgehen, Zeiteinteilung und Arbeitsort selbst.</li>
+          <li>Eigene Arbeitsmittel und eigene Werkzeuge.</li>
+          <li>Abrechnung über Rechnung für erbrachte Leistungen.</li>
+          <li>Offen für weitere Auftraggeber und neue Projekte.</li>
+        </ul>
+      </div>
     </section>
 
   </div>
+
+  <section id="kontakt">
+    <div class="wrap">
+      <div class="cols">
+        <h2>Kontakt</h2>
+        <div>
+          <p class="intro">Sie planen ein Projekt oder haben eine Frage? Schreiben Sie mir kurz, worum es geht – ich melde mich zeitnah.</p>
+          <a class="contact-mail" href="mailto:kontakt@mf-pro.de">kontakt@mf-pro.de</a>
+          <p class="contact-name">mf-pro – Oliver Eckhardt</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer class="site">
